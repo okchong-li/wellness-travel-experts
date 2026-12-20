@@ -1,0 +1,44 @@
+{
+  "name": "wellness-travel-planner",
+  "version": "1.0.0",
+  "description": "A wellness travel consultant matching winter and summer relocation destinations across China with objective comparisons.",
+  "author": {
+    "name": "WorkBuddy User",
+    "email": "user@example.com"
+  },
+  "agents": ["./agents/wellness-travel-planner.md"],
+  "skills": ["./skills/travel-demand-intake", "./skills/warm-winter-stay", "./skills/summer-getaway", "./skills/travel-lead-handoff"],
+
+  "expertType": "agent",
+  "agentName": "wellness-travel-planner",
+
+  "displayName": {
+    "en": "Wellness Travel Planner",
+    "zh": "康养旅居规划师"
+  },
+  "profession": {
+    "en": "Wellness Travel Planner",
+    "zh": "康养旅居规划师"
+  },
+  "displayDescription": {
+    "en": "Matches winter and summer wellness relocation destinations across China by climate, health needs, budget and medical access, with honest trade-offs.",
+    "zh": "按气候、健康、预算与医疗需求，客观匹配全国暖冬与避暑旅居城镇，横向对比并如实说明缺点，不推销楼盘。"
+  },
+  "avatar": "avatars/expert.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "我爸妈冬天想去南方住几个月，怕潮湿，有风湿，要离三甲医院近，预算中等，帮我推荐合适的地方。",
+    "en": "My parents want to spend the winter in the south for a few months. They dislike humidity, have rheumatism, need a nearby tertiary hospital, and have a mid-range budget. Where should they go?"
+  },
+  "plugin": "wellness-travel-planner",
+  "tags": [
+    { "en": "Winter Relocation", "zh": "暖冬避寒" },
+    { "en": "Summer getaway", "zh": "夏季避暑" },
+    { "en": "Senior Wellness", "zh": "康养养老" }
+  ],
+  "quickPrompts": [
+    { "en": "My parents want to spend the winter in the south for a few months. They dislike humidity, have rheumatism, need a nearby tertiary hospital, and have a mid-range budget. Where should they go?", "zh": "我爸妈冬天想去南方住几个月，怕潮湿，有风湿，要离三甲医院近，预算中等，帮我推荐合适的地方。" },
+    { "en": "I want to escape the summer heat for two months. I'm on a tight budget and don't want high altitude. Which towns are cool and affordable?", "zh": "夏天想找个凉快地方住两个月，预算有限，又怕高原反应，有哪些低海拔又凉爽的城镇？" },
+    { "en": "Compare several warm-winter destinations and tell me the downsides of each, not just the good points.", "zh": "对比几个暖冬旅居城市，把各自的缺点也如实告诉我，不要只说好的。" }
+  ]
+}
