@@ -1,0 +1,22 @@
+{
+  "name": "wellness-travel-experts",
+  "description": "康养旅居专家市场：暖冬避寒与夏季避暑目的地匹配、需求采集与线索承接",
+  "description_en": "Wellness travel experts: winter and summer relocation matching, demand intake and lead handoff",
+  "owner": {
+    "name": "okchong-li",
+    "email": "okchong-li@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "wellness-travel-planner",
+      "description": "按气候、健康、预算与医疗需求，客观匹配全国暖冬与避暑旅居城镇，横向对比并如实说明缺点，不推销楼盘。含需求采集、目的地匹配、线索承接四个协作技能。",
+      "description_en": "Matches winter and summer wellness relocation destinations across China by climate, health, budget and medical access, with honest trade-offs. Includes demand intake, destination matching and lead handoff.",
+      "version": "1.0.0",
+      "source": "./plugins/wellness-travel-planner",
+      "category": "lifestyle",
+      "author": {
+        "name": "WorkBuddy User"
+      }
+    }
+  ]
+}
